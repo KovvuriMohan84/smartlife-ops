@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.adk/
+smartlife_agent/.env
+*.log
+.gcloudignore
